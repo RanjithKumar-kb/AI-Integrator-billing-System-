@@ -1,0 +1,6 @@
+{
+  "name": "Tillcraft",
+  "description": "Universal customizable POS and billing platform with dynamic layouts, thermal receipt printing, offline-first inventory, analytics, and optional AI assistance.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
